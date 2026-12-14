@@ -1,6 +1,4 @@
 import DateHandle from "../../DateHandle";
-import GetAllScores from "./GetAllScores";
-import { useNavigate } from "react-router-dom";
 import useScores from "./useScores";
 
 export interface IScoreCardProps {
@@ -28,7 +26,6 @@ export default function ScoreCard(props: IScoreCardProps) {
   const time = myDate.getHours() + ":" + myDate.getMinutes();
 
   const { data: allScores } = useScores();
-  const navigate = useNavigate();
   const deleteHandle = () => {
     const newScores = allScores.filter((singleScore) => singleScore.id !== id);
     localStorage.setItem("allscores", JSON.stringify(newScores));

@@ -34,5 +34,5 @@ export default function useScores() {
     localStorage.setItem("allscores", JSON.stringify(data));
   }, [data]);
   console.log("useScores run");
-  return { data };
+  return { data,setData };
 }

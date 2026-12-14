@@ -1,5 +1,3 @@
-import * as React from "react";
-
 export interface IGetAllScoresProps {}
 
 const myDate = new Date();

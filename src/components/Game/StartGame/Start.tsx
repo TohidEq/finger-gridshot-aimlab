@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import ScoreHandle from "../ScoreGame/ScoreHandle";
-import Score from "../ScoreGame/ScoreHandle";
 
 export interface IStartProps {}
 

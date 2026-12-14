@@ -1,4 +1,3 @@
-import * as React from "react";
 import ScoreCard from "./ScoreCard";
 import { Link } from "react-router-dom";
 
