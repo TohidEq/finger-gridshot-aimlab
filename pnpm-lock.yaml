@@ -20,9 +20,6 @@ importers:
       '@types/jest':
         specifier: ^27.5.2
         version: 27.5.2
-      '@types/node':
-        specifier: ^16.11.56
-        version: 16.18.126
       '@types/react':
         specifier: ^18.0.18
         version: 18.3.32
